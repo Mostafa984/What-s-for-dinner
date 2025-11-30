@@ -1,0 +1,427 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>What's For Dinner</title>
+
+    <link href="../css/all.min.css" rel="stylesheet" />
+    <link href="../css/bootstrap.min.css" rel="stylesheet" />
+    <link href="../css/stylesheet.css" rel="stylesheet" />
+  </head>
+  <body >
+    <header>
+      <div class="navbar shadow-sm">
+        <div class="w-100 bg-white con">
+          <div class="mx-auto container">
+            <div class="space-between p-3">
+              <div class="left-part center">
+                <div class="left-part-content d-flex mb-3 align-items-center">
+                  <div class="icon width-height d-flex mb-3 shadow justify-content-center align-items-center me-2 rounded-circle">
+                    <i class="fa-solid fa-utensils fs-5 text-light"></i>
+                  </div>
+                  <div class="text">
+                    <h1>What's For Dinner</h1>
+                    <p class="semi-heading">Your daily meal inspiration</p>
+                  </div>
+                </div>
+              </div>
+
+              <div class="right-part">
+                <div class="right-part-content d-flex mb-3 align-items-center">
+                  <i class="fa-solid fa-bookmark fs-5 me-3 text-secondary"></i>
+                  <i
+                    class="fa-solid fa-clock-rotate-left fs-5 me-3 text-secondary"
+                  ></i>
+                  <i class="fa-solid fa-gear fs-5 me-3 text-secondary"></i>
+
+                  <div class="image-container">
+                    <img
+                      src="images/avatar-4.jpg"
+                      class="avatar rounded-circle"
+                    />
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </header>
+
+
+
+
+    <main class=" shadow">
+     <!------- First LAYOUT----------------- -->
+     <div class="hero main-content " >
+        <div class="container">
+          <div class="">
+            <div class="content " >
+              <div class="IMAGE position-relative ">
+
+                <img src="images/photo1.jpg"id ="image" class=" object-fit-cover"/>
+
+<!-- Add this somewhere in your hero section, e.g. right after the image -->
+<div id="timeWarning" class="mb-3"></div>
+
+                <div class="space-between bg-white rate rounded-5 position-absolute"  >
+                  <span><i class="fa-solid fa-star text-bg me-2 text-warning"></i></span>
+                  <span class="me-2 fw-bold" id="rating">4.8</span>
+                  <span class="reviews" id="reviews">(356 reviews)</span>
+                </div>
+
+
+                <div class="p-24 bg-white d-flex justify-content-evenly align-items-center rounded-5 details position-absolute">
+
+                    <div class="prep-time" >
+                        <i class="fa-solid fa-clock fs-4" style="color: #FF6F0C;"></i>
+                        <p class="semi-heading" >Prep Time</p>
+                        <p class="fw-bold fs-6" id="prepTime">10 min</p>
+                    </div>
+
+                     <div class="cooking">
+                       <i class="fa-solid fa-fire-burner fs-4 " style="color: #FB2C36;"></i>
+                        <p class="semi-heading" >Cook Time</p>
+                        <p class="fw-bold fs-6" id="cookingTime">15 min</p>
+                    </div>
+
+
+                     <div class="cooking">
+                        <i class="fa-solid fa-users fs-4 text-primary"></i>
+                        <p class="semi-heading">Servings</p>
+                        <p class="fw-bold fs-6" id="people">2 people</p>
+
+</p>
+                    </div>
+                </div>
+              </div>
+
+              <div class="DATA bg-white rounded-4  overflow-auto">
+                <div class="food-data space-between  " ">
+                    <div class="left-side">
+                      <div class="mb-12px">  
+                        <span class="easy  rounded-5" id="level">Easy</span>
+                        <span class="seafood rounded-5" id="type">Seafood</span>
+                    </div>
+                    <h3 class="fw-bold  " id="meal-name">Shrimp Scampi</h3>
+                    <p id="meal-description">Garlicky shrimp in white wine butter sauce</p>
+                    </div>
+
+                    <div class="right-side ">
+                     <div class="center">  
+                      <div class=" saved " > 
+                        <i class="fa-solid fa-bookmark text-bg bg-orange width-height center me-2 rounded-4"></i>
+                      </div>
+                      <div class="share ">
+                         <i class="fa-solid fa-share-nodes bg-orange width-height me-3 rounded-4 center"></i>
+                      </div>
+                    </div>
+                    </div>
+
+
+                    
+
+                </div>
+
+<div class="border-bottom sub-menu ">
+
+<ul class="nav nav-pills mb-3 m-auto   " id="pills-tab" role="tablist">
+  <li class="nav-item " role="presentation">
+    <button class="nav-link active  " id="pills-Ingredients-tab" data-bs-toggle="pill" data-bs-target="#pills-Ingredients" type="button" role="tab" aria-controls="pills-Ingredients" aria-selected="true">
+      <i class="fa-solid fa-list-check"></i>
+      Ingredients</button>
+  </li>
+  <li class="nav-item" role="presentation">
+    <button class="nav-link" id="pills-Instructions-tab" data-bs-toggle="pill" data-bs-target="#pills-Instructions" type="button" role="tab" aria-controls="pills-Instructions" aria-selected="false">
+      <i class="fa-solid fa-book-open"></i>
+      Instructions</button>
+  </li>
+  <li class="nav-item" role="presentation">
+    <button class="nav-link" id="pills-Nutrition-tab" data-bs-toggle="pill" data-bs-target="#pills-Nutrition" type="button" role="tab" aria-controls="pills-Nutrition" aria-selected="false">
+      <i class="fa-solid fa-chart-pie"></i>Nutrition</button>
+  </li>
+  <li class="nav-item" role="presentation">
+    <button class="nav-link" id="pills-chefs-Tips-tab" data-bs-toggle="pill" data-bs-target="#pills-chefs-Tips" type="button" role="tab" aria-controls="pills-chefs-Tips" aria-selected="false">
+      <i class="fa-solid fa-lightbulb"></i>chefs-Tips</button>
+  </li>
+  
+</ul>
+</div>
+
+<div class="tab-content" id="pills-tabContent">
+ 
+   <div class="tab-pane fade show active  " id="pills-Ingredients" role="tabpanel" aria-labelledby="pills-Ingredients-tab" tabindex="0">
+
+    <div class="overflow-auto ingredients">
+<ul class="p-0  ">
+  <li class="list-unstyled  d-flex ">
+    <div class=" mb-12px center bg-main numbering ">1</div>
+<span class="food-discription" id="ingredients1">400g large shrimp, peeled</span>
+  </li>
+  <li class="list-unstyled  d-flex  ">
+    <div class="mb-12px  center bg-main numbering ">2</div>
+<span class="food-discription" id="ingredients2">300g linguine pasta</span>
+  </li>
+  <li class="list-unstyled  d-flex  ">
+    <div class=" mb-12px center bg-main numbering ">3</div>
+<span class="food-discription" id="ingredients3">6 cloves garlic, minced</span>
+  </li>
+  <li class="list-unstyled  d-flex  ">
+    <div class="mb-12px  center bg-main numbering ">4</div>
+<span class="food-discription" id="ingredients4">1/2 cup white wine</span>
+  </li>
+  <li class="list-unstyled  d-flex  ">
+    <div class="mb-12px  center bg-main numbering ">5</div>
+<span class="food-discription" id="ingredients5">
+4 tablespoons butter</span>
+  </li>
+  <li class="list-unstyled  d-flex  ">
+    <div class="mb-12px  center bg-main numbering ">6</div>
+<span class="food-discription" id="ingredients6">2 tablespoons olive oil</span>
+  </li>
+  <li class="list-unstyled  d-flex  ">
+    <div class=" mb-12px center bg-main numbering ">7</div>
+<span class="food-discription" id="ingredients7" >Fresh parsley, chopped</span>
+  </li>
+  <li class="list-unstyled  d-flex  ">
+    <div class="mb-12px  center bg-main numbering ">8</div>
+<span class="food-discription" id="ingredients8">Lemon juice and zest</span>
+  </li>
+  <li class="list-unstyled  d-flex  ">
+    <div class="mb-12px  center bg-main numbering ">9</div>
+<span class="food-discription" id="ingredients9">Red pepper flakes</span>
+  </li>
+</ul>
+</div>
+
+
+  </div>
+
+   <div class="tab-pane fade" id="pills-Instructions" role="tabpanel" aria-labelledby="pills-Instructions-tab" tabindex="1">
+    
+    <div class="instructions" id="instruction">
+      <div class="overflow-auto ">
+
+        <div class="">
+
+<div class="d-flex align-items-center numbers ">
+          <div class="numbering bg-main width-height text-center center text-white">1</div>
+         <p class="food-discription" id="instruction1">Cook linguine according to package directions. Reserve 1 cup pasta water.</p>
+        </div>
+
+
+        
+        <div class="d-flex align-items-center numbers " >
+          <div class="numbering bg-main width-height text-center center text-white">2</div>
+         <p class="food-discription " id="instruction2">Heat olive oil and 2 tablespoons butter in a large pan. Add garlic and red pepper flakes, cook for 1 minute.</p>
+        </div>
+
+        
+        <div class="d-flex align-items-center numbers ">
+          <div class="numbering bg-main width-height text-center center text-white">3</div>
+         <p class="food-discription " id="instruction3">Add shrimp, cook until pink on both sides, about 3-4 minutes. Remove and set aside.</p>
+        </div>
+
+        
+        <div class="d-flex align-items-center numbers ">
+          <div class="numbering bg-main width-height text-center center text-white">4</div>
+         <p class="food-discription " id="instruction4">Add white wine to pan, simmer for 2 minutes. Add remaining butter and lemon juice.</p>
+        </div>
+
+        
+        <div class="d-flex align-items-center numbers ">
+          <div class="numbering bg-main width-height text-center center text-white">5</div>
+         <p class="food-discription " id="instruction5">Return shrimp to pan, add cooked pasta and toss. Add pasta water if needed.</p>
+        </div>
+
+        
+        <div class="d-flex align-items-center numbers ">
+          <div class="numbering bg-main width-height text-center center text-white">6</div>
+         <p class="food-discription " id="instruction6">Garnish with parsley, lemon zest, and serve immediately.</p>
+        </div>
+
+
+
+        </div>
+
+      </div>
+
+
+
+
+    </div>
+  
+  
+  
+  </div>
+  <div class="tab-pane fade" id="pills-Nutrition" role="tabpanel" aria-labelledby="pills-Nutrition-tab" tabindex="2">
+
+
+    <div class="container-nutritions">
+  <div class="calories styling space-between ">
+    <div class="grps d-flex justify-content-start align-items-center ">
+  <div class="icons center me-2">
+  <i class="fa-solid fa-fire text-center" style="color:#F54A00;"></i>
+</div>
+
+   
+      <span class="nutrition-detsils " >Calories</span>
+       </div>
+    <span class="grams" id="calories">520 kcal</span>
+
+    
+  </div>
+
+
+  <div class="protien">
+
+    <div class="calories styling space-between ">
+    <div class="grps d-flex justify-content-start align-items-center ">
+  <div class="icons center me-2 bg-primary-subtle ">
+ <i class="fa-solid fa-dumbbell" style="color: #175ed9;"></i>
+</div>
+
+   
+      <span class="nutrition-detsils " >Protein</span>
+       </div>
+    <span class="grams" id="protien">36g</span>
+
+    
+  </div>
+
+  </div>
+
+  <div class="carbs"><div class="calories styling space-between ">
+    <div class="grps d-flex justify-content-start align-items-center ">
+  <div class="icons center me-2 bg-warning-subtle ">
+  <i class="fa-solid fa-wheat-awn" style="color: #FFD43B;"></i>
+</div>
+
+   
+      <span class="nutrition-detsils " >Carbohydrates</span>
+       </div>
+    <span class="grams" id="Carbohydrates">54g</span>
+
+    
+  </div>
+</div>
+
+  <div class="fats"><div class="calories styling space-between ">
+    <div class="grps d-flex justify-content-start align-items-center ">
+  <div class="icons center me-2 bg-danger-subtle ">
+  <i class="fa-solid fa-droplet" style="color: #ff004c;"></i>
+</div>
+
+   
+      <span class="nutrition-detsils " >Fat</span>
+       </div>
+    <span class="grams" id="fat">18g</span>
+
+    
+  </div>
+</div>
+
+  <div class="fibers">
+<div class="calories styling space-between ">
+    <div class="grps d-flex justify-content-start align-items-center ">
+  <div class="icons center me-2 bg-success-subtle ">
+ <i class="fa-solid fa-seedling" style="color: #63E6BE;"></i>
+</div>
+
+   
+      <span class="nutrition-detsils " >Fiber</span>
+       </div>
+    <span class="grams" id="fiber">3g</span>
+
+    
+  </div>
+
+  </div>
+  <div class="sodium">
+
+<div class="calories styling space-between ">
+    <div class="grps d-flex justify-content-start align-items-center ">
+  <div class="icons center me-2 bg-danger-subtle ">
+  <i class="fa-solid fa-cube" style="color: #d719a4;"></i>
+</div>
+
+   
+      <span class="nutrition-detsils " >Sodium</span>
+       </div>
+    <span class="grams" id="sodium">620mg</span>
+
+    
+  </div>
+
+
+  </div>
+</div>
+
+
+
+
+
+
+
+  </div>
+  <div class="tab-pane fade" id="pills-chefs-Tips" role="tabpanel" aria-labelledby="pills-chefs-Tips-tab" tabindex="3">
+
+    <div class="d-flex checf-tips align-items-center  ">
+      <i class="fa-solid fa-circle-check   rounded-circle "></i>
+      <p class="nutrition-detsils" id="tips1">Don't overcook shrimp - they cook very quickly</p>
+    </div>
+
+     <div class="d-flex checf-tips align-items-center  ">
+      <i class="fa-solid fa-circle-check    "></i>
+      <p class="nutrition-detsils" id="tips2">Use good quality white wine for best flavor</p>
+    </div>
+
+
+     <div class="d-flex checf-tips align-items-center  ">
+      <i class="fa-solid fa-circle-check    "></i>
+      <p class="nutrition-detsils" id="tips3">Toss pasta in sauce for maximum flavor absorption</p>
+    </div>
+
+     <div class="d-flex checf-tips align-items-center  ">
+      <i class="fa-solid fa-circle-check    "></i>
+      <p class="nutrition-detsils" id="tips4">Add extra lemon for bright, fresh taste</p>
+    </div>
+
+
+  </div>
+
+
+
+
+</div>
+
+<div class="mt-5 pt-4">
+<button  onclick="randomNumber()"    class=" shadow  bg-info another-recepie  d-flex justify-content-evenly align-items-center another-recipe" >
+ <i class="fa-solid fa-arrows-rotate text-white"></i>
+ <div class="btn-disc">
+   Try Another Recipe
+ </div>
+</button>
+
+</div>
+
+
+              </div>
+            </div>
+          </div>
+        </div>
+      </div> 
+
+
+
+    </main>
+
+    <script
+      src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+      integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+      crossorigin="anonymous"
+    ></script>
+    <script src="js/myJavaScript.js"></script>
+  </body>
+</html>
